@@ -8,8 +8,7 @@
 
 ```yaml
 Frontend:
-  - HTML / CSS / JavaScript
-  - TypeScript
+  - HTML / CSS / JavaScript / Typescript
   - Vue.js /Quasar.js / Next.js /React Native
 Backend:
   - C# / ASP.NET Web API Entity Framework
